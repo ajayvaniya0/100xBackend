@@ -9,11 +9,11 @@
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json"
-                    }, 
-                }, {
+                    }, body: JSON.stringify({
                     a: a,
                     b: b
                 })
+                });
                 const json = await res.json();
                 document.getElementById("response").innerHTML = json.ans;
 
